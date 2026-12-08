@@ -1,4 +1,4 @@
-# pyDEScont
+# pyDEScont (legacy version - updated version in decomposition-flowlines)
 
 ## Basics
 
