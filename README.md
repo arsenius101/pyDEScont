@@ -1,4 +1,8 @@
-# pyDEScont (legacy version - updated version in decomposition-flowlines)
+# pyDEScont
+
+_This is the legacy version originated in 2020. The README is not updated. 
+All improvements are reported in the DES updated version in the [decomposition-flowlines](https://github.com/arsenius101/decomposition-flowlines) repository.
+The two-machine building block solvers are now available in [twomachine-markov-engines](https://github.com/arsenius101/twomachine-markov-engines)._
 
 ## Basics
 
